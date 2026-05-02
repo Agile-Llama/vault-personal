@@ -4,7 +4,7 @@
 
 ## <font color="#00b050">sein</font> (Irregular)
 Definition: **sein** = to be
-Its the most common verb and is also irregular. 
+Its the most common verb and is also irregular.   
 
 | Pronoun            | Sein |
 | ------------------ | ---- |
